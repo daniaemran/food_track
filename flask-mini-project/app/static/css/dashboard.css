@@ -1,0 +1,93 @@
+/* MAIN CONTAINER */
+.dashboard-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* TITLE */
+.dashboard-container h1 {
+    font-size: 28px;
+    color: #111827;
+    margin-bottom: 10px;
+}
+
+.dashboard-container p {
+    color: #6b7280;
+    margin-bottom: 25px;
+}
+
+/* STATS GRID */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+/* STAT CARD */
+.stat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+    transition: 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+}
+
+/* STAT TITLE */
+.stat-card h3 {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 10px;
+}
+
+/* STAT VALUE */
+.stat-card p {
+    font-size: 22px;
+    font-weight: bold;
+    color: #111827;
+}
+
+/* SECTION TITLE */
+.top-dishes h2 {
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: #111827;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* TABLE HEADER */
+thead {
+    background: #111827;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* TABLE ROWS */
+tbody tr {
+    border-bottom: 1px solid #eee;
+    transition: 0.2s;
+}
+
+tbody tr:hover {
+    background: #f9fafb;
+}

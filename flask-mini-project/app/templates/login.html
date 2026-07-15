@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block title %}
+Login
+{% endblock %}
+
+{% block css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/auth.css') }}">
+{% endblock %}
+{% block content %}
+
+<div class="login-container">
+
+    <h1>Welcome Back</h1>
+
+    <p>
+        Login to access your Food Tracker dashboard.
+    </p>
+
+    <form id="login-form">
+
+        <div class="form-group">
+            <label for="username">
+                Username
+            </label>
+
+            <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Enter username"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="password">
+                Password
+            </label>
+
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter password"
+                required
+            >
+        </div>
+
+        <button type="submit">
+            Login
+        </button>
+
+    </form>
+
+    <p id="login-message"></p>
+
+    <div class="auth-link">
+        <p>
+            Don't have an account?
+            <a href="{{ url_for('auth.signup') }}">
+                Signup
+            </a>
+        </p>
+    </div>
+
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/login.js') }}"></script>
+{% endblock %}

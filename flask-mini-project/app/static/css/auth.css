@@ -1,0 +1,107 @@
+/* PAGE CENTERING */
+body {
+    background: #f5f7fb;
+}
+
+/* MAIN CONTAINER (LOGIN + SIGNUP) */
+.login-container,
+.signup-container {
+    width: 380px;
+    margin: 60px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* HEADINGS */
+.login-container h1,
+.signup-container h1 {
+    font-size: 26px;
+    margin-bottom: 10px;
+    color: #111827;
+}
+
+/* DESCRIPTION TEXT */
+.login-container p,
+.signup-container p {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 20px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* INPUT GROUP */
+.form-group {
+    text-align: left;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+}
+
+/* INPUT FIELDS */
+.form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 5px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.2s;
+}
+
+/* INPUT FOCUS */
+.form-group input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* BUTTON */
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* MESSAGE TEXT */
+#login-message,
+#signup-message {
+    margin-top: 10px;
+    font-size: 13px;
+    color: green;
+}
+
+/* LINK SECTION */
+.auth-link {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.auth-link a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.auth-link a:hover {
+    text-decoration: underline;
+}

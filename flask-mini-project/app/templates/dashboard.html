@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block title %}
+Dashboard
+{% endblock %}
+{% block css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+{% endblock %}
+{% block content %}
+
+<div class="dashboard-container">
+
+    <h1>Food Dashboard 🍽️</h1>
+
+    <p>
+        Welcome to your personal food tracker dashboard.
+    </p>
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <h3>Total Dishes Logged</h3>
+            <p id="total-dishes">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Money Spent</h3>
+            <p id="total-spent">Rs. 0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Most Visited Location</h3>
+            <p id="most-visited-location">-</p>
+        </div>
+
+    </div>
+
+    <section class="top-dishes">
+
+        <h2>Highly Rated Dishes ⭐</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Dish Name</th>
+                    <th>Location</th>
+                    <th>Rating</th>
+                </tr>
+            </thead>
+
+            <tbody id="top-dishes-body">
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,102 @@
+/* PAGE WRAPPER */
+.foods-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* TITLE */
+.foods-container h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #111827;
+}
+
+/* FORM */
+#food-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+    margin-bottom: 20px;
+}
+
+/* INPUTS */
+#food-form input {
+    padding: 10px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.2s;
+}
+
+#food-form input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* BUTTON */
+#food-form button {
+    grid-column: span 2;
+    padding: 10px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#food-form button:hover {
+    background: #1d4ed8;
+}
+
+/* MESSAGE */
+#food-message {
+    margin: 10px 0;
+    font-size: 14px;
+    color: green;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* HEADER */
+thead {
+    background: #111827;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ROWS */
+tbody tr {
+    border-bottom: 1px solid #eee;
+    transition: 0.2s;
+}
+
+tbody tr:hover {
+    background: #f9fafb;
+}
+
+/* ACTION BUTTONS (optional future JS buttons) */
+td button {
+    padding: 5px 10px;
+    font-size: 12px;
+    margin: 0 3px;
+    border-radius: 6px;
+}
